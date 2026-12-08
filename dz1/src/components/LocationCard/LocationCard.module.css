@@ -1,0 +1,35 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s, border-color 0.15s, background 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #a78bfa;
+  background: #263449;
+}
+
+.title {
+  font-size: 17px;
+  color: #f1f5f9;
+  margin-bottom: 4px;
+}
+
+.field {
+  font-size: 14px;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+.label {
+  color: #94a3b8;
+  font-weight: 600;
+}

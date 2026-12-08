@@ -1,0 +1,66 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.title {
+  font-size: 46px;
+  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 800;
+}
+
+.subtitle {
+  color: #94a3b8;
+  font-size: 17px;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 700px;
+  margin-top: 24px;
+}
+
+.linkCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 32px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  text-decoration: none;
+  color: inherit;
+  transition: 0.2s;
+}
+
+.linkCard:hover {
+  border-color: #38bdf8;
+  transform: translateY(-4px);
+}
+
+.icon {
+  font-size: 42px;
+  margin-bottom: 4px;
+}
+
+.linkCard h2 {
+  font-size: 22px;
+  color: #f1f5f9;
+}
+
+.linkCard p {
+  color: #94a3b8;
+  font-size: 14px;
+}

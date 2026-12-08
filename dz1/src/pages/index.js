@@ -1,0 +1,5 @@
+export { default as HomePage } from './HomePage/HomePage.jsx'
+export { default as EpisodeListPage } from './EpisodeListPage/EpisodeListPage.jsx'
+export { default as EpisodeDetailPage } from './EpisodeDetailPage/EpisodeDetailPage.jsx'
+export { default as LocationListPage } from './LocationListPage/LocationListPage.jsx'
+export { default as LocationDetailPage } from './LocationDetailPage/LocationDetailPage.jsx'
